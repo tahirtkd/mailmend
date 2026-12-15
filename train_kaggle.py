@@ -4,7 +4,6 @@
 
 # !pip install -q evaluate rouge_score
 
-import glob
 import pandas as pd
 import evaluate
 from datasets import Dataset
@@ -21,8 +20,9 @@ BASE_MODEL = "google/flan-t5-base"
 PREFIX = "Rewrite this email to be clear and professional: "
 
 # ---- Data ----
-train_csv = glob.glob("/kaggle/input/**/emails_train.csv", recursive=True)[0]
-test_csv = glob.glob("/kaggle/input/**/emails_test.csv", recursive=True)[0]
+# Same files as the Kaggle dataset; read from GitHub so the latest version is always used
+DATA_URL = "https://raw.githubusercontent.com/tahirtkd/mailmend/main/data/"
+train_csv, test_csv = DATA_URL + "emails_train.csv", DATA_URL + "emails_test.csv"
 train_df, test_df = pd.read_csv(train_csv), pd.read_csv(test_csv)
 print(len(train_df), "train rows,", len(test_df), "test rows")
 
