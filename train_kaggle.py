@@ -44,7 +44,7 @@ args = Seq2SeqTrainingArguments(
     learning_rate=3e-4,
     per_device_train_batch_size=8,
     per_device_eval_batch_size=8,
-    num_train_epochs=4,
+    num_train_epochs=6,
     eval_strategy="epoch",
     save_strategy="no",
     logging_steps=25,
@@ -71,7 +71,12 @@ preds = [rewrite(d) for d in test_df["draft"]]
 rouge = evaluate.load("rouge").compute(predictions=preds, references=list(test_df["rewrite"]))
 print("ROUGE on test set:", {k: round(v, 3) for k, v in rouge.items()})
 
-for d in ["hi sir i wont come tomorrow fever. pls manage", "where is the invoice?? need today"]:
+for d in [
+    "hi sir i wont come tomorrow, fever. pls manage",
+    "where is the invoice?? need today",
+    "sorry sir payment late hoga 2 din",
+    "Rahul client dashboard late ho gaya hai, 3 din aur chahiye",
+]:
     print("\nDRAFT:", d, "\nREWRITE:", rewrite(d))
 
 # ---- Publish to Hugging Face ----

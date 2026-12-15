@@ -1,706 +1,667 @@
 id,category,draft,rewrite
-1,payment_reminder,"hi invoice of $3,750 not paid yet. when u will pay","Hi Ananya,
+610,deadline_extension,"sorry Meera we are late on the Q4 report, give us 5 days more pls","Hi Meera,
 
-This is a friendly reminder that the payment of $3,750 is still pending. Could you please confirm when we can expect it to be processed?
+I am sorry, but we are behind schedule on the Q4 report. Could you give us 5 more days to complete it?
 
-If it has already been paid, kindly share the transaction details so we can update our records.
-
-Best regards,
-Aman"
-2,decline,"sorry not possible for me tomorrow. busy","Hi Vikram,
-
-Thank you for thinking of me for the website redesign. Unfortunately, I am fully committed to my current tasks and would not be able to give it the attention it needs right now.
-
-I would be happy to help in a smaller way or to take it on once my current work is finished.
+I will keep you updated on progress. Please let me know if this works for you.
 
 Best regards,
-Tahir"
-3,job_application,"applying for developer role. have 5 yrs exp. cv attached","Dear Meera,
+[Your Name]"
+611,payment_delay,"Ananya $1,200 7 din baad bhej dunga, abhi thoda issue hai","Hi Ananya,
 
-I am writing to apply for a developer position at Nova Retail. I have attached my resume for your review, which outlines my skills and experience.
+Due to a temporary issue, I will send the payment of $1,200 in 7 days. I apologise for the delay.
 
-I would welcome the opportunity to discuss how I can contribute to your team. Thank you for your time and consideration.
-
-Kind regards,
-Nikhil"
-4,issue_report,"site down!!! check now","Hi Rahul,
-
-We are seeing an issue in the data migration: users have been unable to log in since this morning. This is affecting customers, so could you please look into it as a priority?
-
-I am happy to share logs or screenshots if needed.
-
-Thanks,
-Nikhil"
-5,leave_request,"not coming next Monday, urgent work at home. sorry for late info","Hi Sneha,
-
-I would like to request leave on next Monday due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
+Thank you for your understanding.
 
 Best regards,
-Riya"
-6,issue_report,"site down!!! check now","Hi Priya,
+[Your Name]"
+612,leave_request,"not coming on Thursday bcoz of a doctor's appointment, sorry for late info","Hi,
 
-We are seeing an issue in the client dashboard: users have been unable to log in since this morning. This is affecting customers, so could you please look into it as a priority?
+Due to a doctor's appointment, I will not be able to come in on Thursday. I apologise for the late notice and will make sure my pending work is covered.
 
-I am happy to share logs or screenshots if needed.
-
-Thanks,
-Dev"
-7,meeting_request,"need 30 min with you abt the Q4 report. next Monday 11:30 AM fine??","Hi Rahul,
-
-Could we schedule a 30-minute meeting on next Monday at 11:30 AM to discuss the Q4 report? I would like to review the current status and agree on next steps.
-
-If that time does not suit you, please suggest another slot.
-
-Thanks,
-Pooja"
-8,meeting_request,"Neha can we meet Tuesday 10 AM? want to discuss the marketing campaign","Hi Neha,
-
-Could we schedule a 30-minute meeting on Tuesday at 10 AM to discuss the marketing campaign? I would like to review the current status and agree on next steps.
-
-If that time does not suit you, please suggest another slot.
-
-Thanks,
-Tahir"
-9,leave_request,"not coming next Monday, urgent work at home. sorry for late info","Hi Karan,
-
-I would like to request leave on next Monday due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
+Please let me know if this is okay.
 
 Best regards,
-Riya"
-10,meeting_request,"Aisha can we meet Thursday 11:30 AM? want to discuss the client dashboard","Hi Aisha,
+[Your Name]"
+613,deadline_extension,"sorry Neha we are late on the mobile app launch, give us 10 days more pls","Hi Neha,
 
-Could we schedule a 30-minute meeting on Thursday at 11:30 AM to discuss the client dashboard? I would like to review the current status and agree on next steps.
+I am sorry, but we are behind schedule on the mobile app launch. Could you give us 10 more days to complete it?
 
-If that time does not suit you, please suggest another slot.
-
-Thanks,
-Sahil"
-11,payment_reminder,"Neha payment of $3,750 still pending. pls clear it","Hi Neha,
-
-This is a friendly reminder that the payment of $3,750 is still pending. Could you please confirm when we can expect it to be processed?
-
-If it has already been paid, kindly share the transaction details so we can update our records.
+I will keep you updated on progress. Please let me know if this works for you.
 
 Best regards,
-Zoya"
-12,reschedule,"something came up, lets move our call to some other day","Hi Sara,
+[Your Name]"
+614,decline,"sorry not possible for me on Friday. busy","Hi,
 
-I am sorry, but I will not be able to attend our meeting on Monday at 10 AM. Could we reschedule to another time that works for you?
+Unfortunately, I will not be available on Friday, as I am already committed elsewhere.
+
+I hope you understand.
+
+Best regards,
+[Your Name]"
+615,deadline_extension,"sorry John we are late on the website redesign, give us 2 days more pls","Hi John,
+
+I am sorry, but we are behind schedule on the website redesign. Could you give us 2 more days to complete it?
+
+I will keep you updated on progress. Please let me know if this works for you.
+
+Best regards,
+[Your Name]"
+616,decline,"sorry not possible for me tomorrow. busy","Hi,
+
+Unfortunately, I will not be available tomorrow, as I am already committed elsewhere.
+
+I hope you understand.
+
+Best regards,
+[Your Name]"
+617,request_info,"where is the sales figures?? need today","Hi,
+
+Could you please share the sales figures? I need it today, so receiving it soon would be a great help.
+
+Thanks in advance,
+[Your Name]"
+618,reschedule,"something came up, lets move our call on Wednesday to some other day","Hi,
+
+Something has come up, so I will not be able to join our call on Wednesday. Could we move it to another day?
 
 I apologise for the inconvenience.
 
 Best regards,
-Nikhil"
-13,apology,"sorry Rahul my mistake, sent wrong presentation. will fix","Hi Rahul,
+[Your Name]"
+619,leave_request,"not coming on Tuesday bcoz of fever, sorry for late info","Hi,
 
-I apologise for sending the wrong presentation yesterday. That was my mistake. I have attached the correct version and added an extra check to make sure this does not happen again.
+Due to fever, I will not be able to come in on Tuesday. I apologise for the late notice and will make sure my pending work is covered.
+
+Please let me know if this is okay.
+
+Best regards,
+[Your Name]"
+620,status_update,"update: the Q4 report testing going on, some bugs, done by on Monday","Hi,
+
+Here is an update on the Q4 report: testing is in progress and we are fixing a few bugs. We expect to finish on Monday.
+
+I will let you know if anything changes.
+
+Best regards,
+[Your Name]"
+621,apology,"my bad abt the test report issue Priya. wont happen again","Hi Priya,
+
+I apologise for the issue with the test report. I will make sure it does not happen again.
 
 Thank you for your patience.
 
 Best regards,
-Dev"
-14,introduction,"connecting u both. discuss the data migration directly","Hi Rohan,
+[Your Name]"
+622,thank_you,"Rahul great job on the client dashboard thanks man","Hi Rahul,
 
-I would like to introduce you to Aman, who is working on the data migration. I think a quick conversation between you two would be useful, so I will let you take it from here.
-
-Best regards"
-15,complaint,"very disappointed. ordered office chair 5 days back still nothing. fix this","Hello Skyline Logistics Support Team,
-
-I am writing about my office chair, which has not been delivered even though it has been 5 days since I placed the order. I have not yet received an update on its status.
-
-Could you please check this and let me know when I can expect delivery?
-
-Thank you,
-Tahir"
-16,follow_up,"reminder!!! still waiting for ur response on the website redesign","Hi Rohan,
-
-I am following up on my earlier email about the website redesign. Could you share an update when you have a moment? Your input will help us plan the next steps.
-
-Thank you,
-Dev"
-17,thank_you,"Imran great job on the payment integration thanks man","Hi Imran,
-
-Thank you for your help with the payment integration. Your support made a real difference, and I really appreciate the time you put in.
+Great job on the client dashboard, and thank you for all your work on it. I really appreciate it.
 
 Best regards,
-Zoya"
-18,payment_reminder,"BrightPath has not paid Rs 1,20,000. its been 5 weeks. do something","Hi Neha,
+[Your Name]"
+623,thank_you,"Kavya great job on the onboarding flow thanks man","Hi Kavya,
 
-This is a friendly reminder that the payment of Rs 1,20,000 is still pending. Could you please confirm when we can expect it to be processed?
-
-If it has already been paid, kindly share the transaction details so we can update our records.
+Great job on the onboarding flow, and thank you for all your work on it. I really appreciate it.
 
 Best regards,
-Nikhil"
-19,complaint,"very disappointed. ordered laptop 3 days back still nothing. fix this","Hello Skyline Logistics Support Team,
+[Your Name]"
+624,status_update,"update: the data migration testing going on, some bugs, done by on Thursday","Hi,
 
-I am writing about my laptop, which has not been delivered even though it has been 3 days since I placed the order. I have not yet received an update on its status.
+Here is an update on the data migration: testing is in progress and we are fixing a few bugs. We expect to finish on Thursday.
 
-Could you please check this and let me know when I can expect delivery?
+I will let you know if anything changes.
 
-Thank you,
-Zoya"
-20,job_application,"hi i want job in Acme Corp. resume attached. pls check","Dear Vikram,
+Best regards,
+[Your Name]"
+625,request_info,"where is the test report?? need today","Hi,
 
-I am writing to apply for a developer position at Acme Corp. I have attached my resume for your review, which outlines my skills and experience.
-
-I would welcome the opportunity to discuss how I can contribute to your team. Thank you for your time and consideration.
-
-Kind regards,
-Pooja"
-21,introduction,"Aisha meet Zoya, he works on the mobile app launch. talk to him","Hi Aisha,
-
-I would like to introduce you to Zoya, who is working on the mobile app launch. I think a quick conversation between you two would be useful, so I will let you take it from here.
-
-Best regards"
-22,request_info,"pls share design files for the website redesign. urgent","Hi Sara,
-
-Could you please share the design files for the website redesign? I need it to complete the next step, so receiving it by end of day would be a great help.
+Could you please share the test report? I need it today, so receiving it soon would be a great help.
 
 Thanks in advance,
-Tahir"
-23,introduction,"Neha meet Tahir, he works on the payment integration. talk to him","Hi Neha,
+[Your Name]"
+626,issue_report,"Meera the client dashboard down!!! check now","Hi Meera,
 
-I would like to introduce you to Tahir, who is working on the payment integration. I think a quick conversation between you two would be useful, so I will let you take it from here.
+The client dashboard is down. Could you please check it right away?
 
-Best regards"
-24,issue_report,"site down!!! check now","Hi Meera,
-
-We are seeing an issue in the website redesign: users have been unable to log in since this morning. This is affecting customers, so could you please look into it as a priority?
-
-I am happy to share logs or screenshots if needed.
+I can share logs or screenshots if needed.
 
 Thanks,
-Aman"
-25,issue_report,"getting error in the onboarding flow since morning. pls look","Hi Arjun,
+[Your Name]"
+627,leave_request,"not coming on Friday bcoz of a personal emergency, sorry for late info","Hi,
 
-We are seeing an issue in the onboarding flow: users have been unable to log in since this morning. This is affecting customers, so could you please look into it as a priority?
+Due to a personal emergency, I will not be able to come in on Friday. I apologise for the late notice and will make sure my pending work is covered.
 
-I am happy to share logs or screenshots if needed.
-
-Thanks,
-Riya"
-26,status_update,"update: the payment integration 70% done. testing going on. some issues","Hi Kavya,
-
-Here is a quick update on the payment integration:
-
-- Most of the work is complete and testing is in progress.
-- A few open issues are being fixed.
-- We expect to finish by Monday.
-
-I will let you know right away if anything changes.
+Please let me know if this is okay.
 
 Best regards,
-Sahil"
-27,status_update,"the payment integration status - backend done, frontend pending, ETA Tuesday","Hi Imran,
+[Your Name]"
+628,follow_up,"reminder!!! still waiting for ur response on the website redesign","Hi,
 
-Here is a quick update on the payment integration:
-
-- Most of the work is complete and testing is in progress.
-- A few open issues are being fixed.
-- We expect to finish by Tuesday.
-
-I will let you know right away if anything changes.
-
-Best regards,
-Dev"
-28,decline,"no bandwidth for the mobile app launch. ask someone else","Hi Karan,
-
-Thank you for thinking of me for the mobile app launch. Unfortunately, I am fully committed to my current tasks and would not be able to give it the attention it needs right now.
-
-I would be happy to help in a smaller way or to take it on once my current work is finished.
-
-Best regards,
-Dev"
-29,thank_you,"thanks Rahul for help on the website redesign","Hi Rahul,
-
-Thank you for your help with the website redesign. Your support made a real difference, and I really appreciate the time you put in.
-
-Best regards,
-Riya"
-30,decline,"no bandwidth for the mobile app launch. ask someone else","Hi Sara,
-
-Thank you for thinking of me for the mobile app launch. Unfortunately, I am fully committed to my current tasks and would not be able to give it the attention it needs right now.
-
-I would be happy to help in a smaller way or to take it on once my current work is finished.
-
-Best regards,
-Sahil"
-31,leave_request,"Sara sir/mam i need leave Wednesday. family function. will finish pending work later ok","Hi Sara,
-
-I would like to request leave on Wednesday due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
-
-Best regards,
-Pooja"
-32,follow_up,"reminder!!! still waiting for ur response on the Q4 report","Hi Meera,
-
-I am following up on my earlier email about the Q4 report. Could you share an update when you have a moment? Your input will help us plan the next steps.
+This is a gentle reminder that I am still waiting for your response on the website redesign. Could you share an update when you have a moment?
 
 Thank you,
-Zoya"
-33,status_update,"update: the website redesign 70% done. testing going on. some issues","Hi Kavya,
+[Your Name]"
+629,thank_you,"Aisha great job on the client dashboard thanks man","Hi Aisha,
 
-Here is a quick update on the website redesign:
-
-- Most of the work is complete and testing is in progress.
-- A few open issues are being fixed.
-- We expect to finish by tomorrow.
-
-I will let you know right away if anything changes.
+Great job on the client dashboard, and thank you for all your work on it. I really appreciate it.
 
 Best regards,
-Riya"
-34,issue_report,"getting error in the data migration since morning. pls look","Hi Kavya,
+[Your Name]"
+630,deadline_extension,"sorry John we are late on the marketing campaign, give us 10 days more pls","Hi John,
 
-We are seeing an issue in the data migration: users have been unable to log in since this morning. This is affecting customers, so could you please look into it as a priority?
+I am sorry, but we are behind schedule on the marketing campaign. Could you give us 10 more days to complete it?
 
-I am happy to share logs or screenshots if needed.
+I will keep you updated on progress. Please let me know if this works for you.
+
+Best regards,
+[Your Name]"
+631,meeting_request,"need 30 min with you abt the client dashboard. on Tuesday 2 PM fine??","Hi,
+
+Could I have 30 minutes of your time on Tuesday at 2 PM to discuss the client dashboard?
+
+If that does not suit you, please suggest another slot.
 
 Thanks,
-Zoya"
-35,request_info,"where is the invoice?? need today","Hi Sneha,
+[Your Name]"
+632,complaint,"worst support ever. no one replies abt my order","Hello Support Team,
 
-Could you please share the invoice for the Q4 report? I need it to complete the next step, so receiving it by end of day would be a great help.
+I have not received any reply about my order. Could you please look into this and update me on its status?
 
-Thanks in advance,
-Riya"
-36,apology,"sorry Rahul my mistake, sent wrong invoice. will fix","Hi Rahul,
+Thank you,
+[Your Name]"
+633,issue_report,"Kavya the Q4 report down!!! check now","Hi Kavya,
 
-I apologise for sending the wrong invoice yesterday. That was my mistake. I have attached the correct version and added an extra check to make sure this does not happen again.
+The Q4 report is down. Could you please check it right away?
+
+I can share logs or screenshots if needed.
+
+Thanks,
+[Your Name]"
+634,thank_you,"Sneha great job on the Q4 report thanks man","Hi Sneha,
+
+Great job on the Q4 report, and thank you for all your work on it. I really appreciate it.
+
+Best regards,
+[Your Name]"
+635,leave_request,"not coming tomorrow bcoz of my sister's wedding, sorry for late info","Hi,
+
+Due to my sister's wedding, I will not be able to come in tomorrow. I apologise for the late notice and will make sure my pending work is covered.
+
+Please let me know if this is okay.
+
+Best regards,
+[Your Name]"
+636,complaint,"worst support ever. no one replies abt my headphones","Hello Support Team,
+
+I have not received any reply about my headphones. Could you please look into this and update me on its status?
+
+Thank you,
+[Your Name]"
+637,meeting_request,"need 30 min with you abt the client dashboard. on Thursday 3 PM fine??","Hi,
+
+Could I have 30 minutes of your time on Thursday at 3 PM to discuss the client dashboard?
+
+If that does not suit you, please suggest another slot.
+
+Thanks,
+[Your Name]"
+638,apology,"my bad abt the contract issue Meera. wont happen again","Hi Meera,
+
+I apologise for the issue with the contract. I will make sure it does not happen again.
 
 Thank you for your patience.
 
 Best regards,
-Dev"
-37,payment_reminder,"GreenLeaf Foods has not paid Rs 48,500. its been 3 weeks. do something","Hi Neha,
+[Your Name]"
+639,reschedule,"something came up, lets move our call next Monday to some other day","Hi,
 
-This is a friendly reminder that the payment of Rs 48,500 is still pending. Could you please confirm when we can expect it to be processed?
+Something has come up, so I will not be able to join our call next Monday. Could we move it to another day?
 
-If it has already been paid, kindly share the transaction details so we can update our records.
+I apologise for the inconvenience.
 
 Best regards,
-Pooja"
-38,job_application,"applying for developer role. have 2 yrs exp. cv attached","Dear Ananya,
+[Your Name]"
+640,issue_report,"Neha the onboarding flow down!!! check now","Hi Neha,
 
-I am writing to apply for a developer position at Pixel Studio. I have attached my resume for your review, which outlines my skills and experience.
+The onboarding flow is down. Could you please check it right away?
 
-I would welcome the opportunity to discuss how I can contribute to your team. Thank you for your time and consideration.
+I can share logs or screenshots if needed.
 
-Kind regards,
-Nikhil"
-39,complaint,"Skyline Logistics your service is very bad. printer not delivered since 10 days","Hello Skyline Logistics Support Team,
+Thanks,
+[Your Name]"
+641,follow_up,"reminder!!! still waiting for ur response on the payment integration","Hi,
 
-I am writing about my printer, which has not been delivered even though it has been 10 days since I placed the order. I have not yet received an update on its status.
-
-Could you please check this and let me know when I can expect delivery?
+This is a gentle reminder that I am still waiting for your response on the payment integration. Could you share an update when you have a moment?
 
 Thank you,
-Nikhil"
-40,request_info,"pls share access card for the mobile app launch. urgent","Hi Imran,
+[Your Name]"
+642,status_update,"update: the data migration testing going on, some bugs, done by next Monday","Hi,
 
-Could you please share the access card for the mobile app launch? I need it to complete the next step, so receiving it by end of day would be a great help.
+Here is an update on the data migration: testing is in progress and we are fixing a few bugs. We expect to finish next Monday.
 
-Thanks in advance,
-Aman"
-41,reschedule,"something came up, lets move our call to some other day","Hi Kavya,
+I will let you know if anything changes.
 
-I am sorry, but I will not be able to attend our meeting on Wednesday at 10 AM. Could we reschedule to another time that works for you?
+Best regards,
+[Your Name]"
+643,reschedule,"something came up, lets move our call on Tuesday to some other day","Hi,
+
+Something has come up, so I will not be able to join our call on Tuesday. Could we move it to another day?
 
 I apologise for the inconvenience.
 
 Best regards,
-Aman"
-42,leave_request,"not coming Thursday, urgent work at home. sorry for late info","Hi Karan,
+[Your Name]"
+644,apology,"my bad abt the invoice issue Karan. wont happen again","Hi Karan,
 
-I would like to request leave on Thursday due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
-
-Best regards,
-Pooja"
-43,complaint,"very disappointed. ordered printer 10 days back still nothing. fix this","Hello BrightPath Support Team,
-
-I am writing about my printer, which has not been delivered even though it has been 10 days since I placed the order. I have not yet received an update on its status.
-
-Could you please check this and let me know when I can expect delivery?
-
-Thank you,
-Nikhil"
-44,leave_request,"David sir/mam i need leave tomorrow. family function. will finish pending work later ok","Hi David,
-
-I would like to request leave on tomorrow due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
-
-Best regards,
-Dev"
-45,job_application,"hi i want job in Acme Corp. resume attached. pls check","Dear Ananya,
-
-I am writing to apply for a developer position at Acme Corp. I have attached my resume for your review, which outlines my skills and experience.
-
-I would welcome the opportunity to discuss how I can contribute to your team. Thank you for your time and consideration.
-
-Kind regards,
-Nikhil"
-46,follow_up,"hello following up again on the payment integration. pls reply asap","Hi Meera,
-
-I am following up on my earlier email about the payment integration. Could you share an update when you have a moment? Your input will help us plan the next steps.
-
-Thank you,
-Zoya"
-47,issue_report,"getting error in the mobile app launch since morning. pls look","Hi Kavya,
-
-We are seeing an issue in the mobile app launch: users have been unable to log in since this morning. This is affecting customers, so could you please look into it as a priority?
-
-I am happy to share logs or screenshots if needed.
-
-Thanks,
-Nikhil"
-48,status_update,"the data migration status - backend done, frontend pending, ETA Thursday","Hi Imran,
-
-Here is a quick update on the data migration:
-
-- Most of the work is complete and testing is in progress.
-- A few open issues are being fixed.
-- We expect to finish by Thursday.
-
-I will let you know right away if anything changes.
-
-Best regards,
-Nikhil"
-49,thank_you,"thanks Neha for help on the data migration","Hi Neha,
-
-Thank you for your help with the data migration. Your support made a real difference, and I really appreciate the time you put in.
-
-Best regards,
-Nikhil"
-50,job_application,"applying for developer role. have 7 yrs exp. cv attached","Dear Rahul,
-
-I am writing to apply for a developer position at GreenLeaf Foods. I have attached my resume for your review, which outlines my skills and experience.
-
-I would welcome the opportunity to discuss how I can contribute to your team. Thank you for your time and consideration.
-
-Kind regards,
-Sahil"
-51,deadline_extension,"sorry Rohan we are late on the client dashboard, give us 5 days more pls","Hi Rohan,
-
-I wanted to give you an early update on the client dashboard. We have found a few issues during testing that need to be fixed properly, so we will need 5 more days to deliver it.
-
-I will share a revised timeline and daily progress updates. Please let me know if this extension works for you.
-
-Best regards,
-Tahir"
-52,leave_request,"not coming Tuesday, urgent work at home. sorry for late info","Hi Karan,
-
-I would like to request leave on Tuesday due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
-
-Best regards,
-Zoya"
-53,status_update,"Karan fyi the mobile app launch almost done, few things left, will finish by Wednesday","Hi Karan,
-
-Here is a quick update on the mobile app launch:
-
-- Most of the work is complete and testing is in progress.
-- A few open issues are being fixed.
-- We expect to finish by Wednesday.
-
-I will let you know right away if anything changes.
-
-Best regards,
-Sahil"
-54,meeting_request,"lets do a call Friday at 5 PM regarding the onboarding flow. ok?","Hi David,
-
-Could we schedule a 30-minute meeting on Friday at 5 PM to discuss the onboarding flow? I would like to review the current status and agree on next steps.
-
-If that time does not suit you, please suggest another slot.
-
-Thanks,
-Nikhil"
-55,deadline_extension,"hey the onboarding flow thing is delayed. can we push deadline? 10 days maybe","Hi Rohan,
-
-I wanted to give you an early update on the onboarding flow. We have found a few issues during testing that need to be fixed properly, so we will need 10 more days to deliver it.
-
-I will share a revised timeline and daily progress updates. Please let me know if this extension works for you.
-
-Best regards,
-Dev"
-56,leave_request,"Aisha sir/mam i need leave Friday. family function. will finish pending work later ok","Hi Aisha,
-
-I would like to request leave on Friday due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
-
-Best regards,
-Sahil"
-57,payment_reminder,"David payment of Rs 25,000 still pending. pls clear it","Hi David,
-
-This is a friendly reminder that the payment of Rs 25,000 is still pending. Could you please confirm when we can expect it to be processed?
-
-If it has already been paid, kindly share the transaction details so we can update our records.
-
-Best regards,
-Sahil"
-58,payment_reminder,"Pixel Studio has not paid Rs 25,000. its been 7 weeks. do something","Hi John,
-
-This is a friendly reminder that the payment of Rs 25,000 is still pending. Could you please confirm when we can expect it to be processed?
-
-If it has already been paid, kindly share the transaction details so we can update our records.
-
-Best regards,
-Dev"
-59,leave_request,"hi Rohan i wont come Monday some personal work is there. pls manage","Hi Rohan,
-
-I would like to request leave on Monday due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
-
-Best regards,
-Tahir"
-60,job_application,"hi i want job in Pixel Studio. resume attached. pls check","Dear Kavya,
-
-I am writing to apply for a developer position at Pixel Studio. I have attached my resume for your review, which outlines my skills and experience.
-
-I would welcome the opportunity to discuss how I can contribute to your team. Thank you for your time and consideration.
-
-Kind regards,
-Pooja"
-61,job_application,"Priya sir any opening in ur company? i am fresher","Dear Priya,
-
-I am writing to apply for a developer position at Acme Corp. I have attached my resume for your review, which outlines my skills and experience.
-
-I would welcome the opportunity to discuss how I can contribute to your team. Thank you for your time and consideration.
-
-Kind regards,
-Dev"
-62,deadline_extension,"John the data migration will not be done by Wednesday. need 7 more days. lots of bugs","Hi John,
-
-I wanted to give you an early update on the data migration. We have found a few issues during testing that need to be fixed properly, so we will need 7 more days to deliver it.
-
-I will share a revised timeline and daily progress updates. Please let me know if this extension works for you.
-
-Best regards,
-Riya"
-63,decline,"sorry not possible for me Wednesday. busy","Hi Sneha,
-
-Thank you for thinking of me for the payment integration. Unfortunately, I am fully committed to my current tasks and would not be able to give it the attention it needs right now.
-
-I would be happy to help in a smaller way or to take it on once my current work is finished.
-
-Best regards,
-Tahir"
-64,follow_up,"Meera any update?? sent mail last week no reply","Hi Meera,
-
-I am following up on my earlier email about the data migration. Could you share an update when you have a moment? Your input will help us plan the next steps.
-
-Thank you,
-Riya"
-65,thank_you,"thx for yesterday, it was helpful","Hi Kavya,
-
-Thank you for your help with the onboarding flow. Your support made a real difference, and I really appreciate the time you put in.
-
-Best regards,
-Dev"
-66,status_update,"Meera fyi the mobile app launch almost done, few things left, will finish by Monday","Hi Meera,
-
-Here is a quick update on the mobile app launch:
-
-- Most of the work is complete and testing is in progress.
-- A few open issues are being fixed.
-- We expect to finish by Monday.
-
-I will let you know right away if anything changes.
-
-Best regards,
-Nikhil"
-67,decline,"Rohan cant take this the mobile app launch now, too much work","Hi Rohan,
-
-Thank you for thinking of me for the mobile app launch. Unfortunately, I am fully committed to my current tasks and would not be able to give it the attention it needs right now.
-
-I would be happy to help in a smaller way or to take it on once my current work is finished.
-
-Best regards,
-Aman"
-68,decline,"no bandwidth for the payment integration. ask someone else","Hi David,
-
-Thank you for thinking of me for the payment integration. Unfortunately, I am fully committed to my current tasks and would not be able to give it the attention it needs right now.
-
-I would be happy to help in a smaller way or to take it on once my current work is finished.
-
-Best regards,
-Sahil"
-69,introduction,"connecting u both. discuss the client dashboard directly","Hi Rahul,
-
-I would like to introduce you to Aman, who is working on the client dashboard. I think a quick conversation between you two would be useful, so I will let you take it from here.
-
-Best regards"
-70,reschedule,"Arjun cant make it to meeting tomorrow. can we shift","Hi Arjun,
-
-I am sorry, but I will not be able to attend our meeting on tomorrow at 11:30 AM. Could we reschedule to another time that works for you?
-
-I apologise for the inconvenience.
-
-Best regards,
-Tahir"
-71,payment_reminder,"Skyline Logistics has not paid Rs 48,500. its been 5 weeks. do something","Hi Sneha,
-
-This is a friendly reminder that the payment of Rs 48,500 is still pending. Could you please confirm when we can expect it to be processed?
-
-If it has already been paid, kindly share the transaction details so we can update our records.
-
-Best regards,
-Pooja"
-72,meeting_request,"Rohan can we meet tomorrow 10 AM? want to discuss the data migration","Hi Rohan,
-
-Could we schedule a 30-minute meeting on tomorrow at 10 AM to discuss the data migration? I would like to review the current status and agree on next steps.
-
-If that time does not suit you, please suggest another slot.
-
-Thanks,
-Dev"
-73,reschedule,"something came up, lets move our call to some other day","Hi Imran,
-
-I am sorry, but I will not be able to attend our meeting on Wednesday at 11:30 AM. Could we reschedule to another time that works for you?
-
-I apologise for the inconvenience.
-
-Best regards,
-Sahil"
-74,issue_report,"site down!!! check now","Hi Ananya,
-
-We are seeing an issue in the onboarding flow: users have been unable to log in since this morning. This is affecting customers, so could you please look into it as a priority?
-
-I am happy to share logs or screenshots if needed.
-
-Thanks,
-Sahil"
-75,meeting_request,"lets do a call Friday at 2 PM regarding the payment integration. ok?","Hi Sara,
-
-Could we schedule a 30-minute meeting on Friday at 2 PM to discuss the payment integration? I would like to review the current status and agree on next steps.
-
-If that time does not suit you, please suggest another slot.
-
-Thanks,
-Zoya"
-76,introduction,"connecting u both. discuss the client dashboard directly","Hi Kavya,
-
-I would like to introduce you to Pooja, who is working on the client dashboard. I think a quick conversation between you two would be useful, so I will let you take it from here.
-
-Best regards"
-77,decline,"no bandwidth for the data migration. ask someone else","Hi Rahul,
-
-Thank you for thinking of me for the data migration. Unfortunately, I am fully committed to my current tasks and would not be able to give it the attention it needs right now.
-
-I would be happy to help in a smaller way or to take it on once my current work is finished.
-
-Best regards,
-Nikhil"
-78,reschedule,"Imran cant make it to meeting tomorrow. can we shift","Hi Imran,
-
-I am sorry, but I will not be able to attend our meeting on tomorrow at 4:30 PM. Could we reschedule to another time that works for you?
-
-I apologise for the inconvenience.
-
-Best regards,
-Sahil"
-79,job_application,"applying for developer role. have 2 yrs exp. cv attached","Dear John,
-
-I am writing to apply for a developer position at Pixel Studio. I have attached my resume for your review, which outlines my skills and experience.
-
-I would welcome the opportunity to discuss how I can contribute to your team. Thank you for your time and consideration.
-
-Kind regards,
-Pooja"
-80,reschedule,"Karan cant make it to meeting Monday. can we shift","Hi Karan,
-
-I am sorry, but I will not be able to attend our meeting on Monday at 5 PM. Could we reschedule to another time that works for you?
-
-I apologise for the inconvenience.
-
-Best regards,
-Sahil"
-81,leave_request,"hi David i wont come Thursday some personal work is there. pls manage","Hi David,
-
-I would like to request leave on Thursday due to a personal commitment. I will make sure my pending tasks are covered before then and will catch up on anything urgent when I return.
-
-Please let me know if this works.
-
-Best regards,
-Tahir"
-82,introduction,"Kavya meet Zoya, he works on the client dashboard. talk to him","Hi Kavya,
-
-I would like to introduce you to Zoya, who is working on the client dashboard. I think a quick conversation between you two would be useful, so I will let you take it from here.
-
-Best regards"
-83,apology,"oops sent the wrong laptop yesterday. sorry. correct one coming","Hi Sara,
-
-I apologise for sending the wrong laptop yesterday. That was my mistake. I have attached the correct version and added an extra check to make sure this does not happen again.
+I apologise for the issue with the invoice. I will make sure it does not happen again.
 
 Thank you for your patience.
 
 Best regards,
-Dev"
-84,complaint,"very disappointed. ordered laptop 2 days back still nothing. fix this","Hello GreenLeaf Foods Support Team,
+[Your Name]"
+645,payment_delay,"Ananya $1,200 2 din baad bhej dunga, abhi thoda issue hai","Hi Ananya,
 
-I am writing about my laptop, which has not been delivered even though it has been 2 days since I placed the order. I have not yet received an update on its status.
+Due to a temporary issue, I will send the payment of $1,200 in 2 days. I apologise for the delay.
 
-Could you please check this and let me know when I can expect delivery?
-
-Thank you,
-Zoya"
-85,decline,"no bandwidth for the website redesign. ask someone else","Hi Kavya,
-
-Thank you for thinking of me for the website redesign. Unfortunately, I am fully committed to my current tasks and would not be able to give it the attention it needs right now.
-
-I would be happy to help in a smaller way or to take it on once my current work is finished.
+Thank you for your understanding.
 
 Best regards,
-Pooja"
-86,status_update,"update: the onboarding flow 70% done. testing going on. some issues","Hi Arjun,
+[Your Name]"
+646,deadline_extension,"sorry Rohan we are late on the payment integration, give us 10 days more pls","Hi Rohan,
 
-Here is a quick update on the onboarding flow:
+I am sorry, but we are behind schedule on the payment integration. Could you give us 10 more days to complete it?
 
-- Most of the work is complete and testing is in progress.
-- A few open issues are being fixed.
-- We expect to finish by Wednesday.
-
-I will let you know right away if anything changes.
+I will keep you updated on progress. Please let me know if this works for you.
 
 Best regards,
-Sahil"
-87,complaint,"Pixel Studio your service is very bad. headphones not delivered since 5 days","Hello Pixel Studio Support Team,
+[Your Name]"
+647,status_update,"update: the website redesign testing going on, some bugs, done by on Thursday","Hi,
 
-I am writing about my headphones, which has not been delivered even though it has been 5 days since I placed the order. I have not yet received an update on its status.
+Here is an update on the website redesign: testing is in progress and we are fixing a few bugs. We expect to finish on Thursday.
 
-Could you please check this and let me know when I can expect delivery?
+I will let you know if anything changes.
+
+Best regards,
+[Your Name]"
+648,decline,"sorry not possible for me on Tuesday. busy","Hi,
+
+Unfortunately, I will not be available on Tuesday, as I am already committed elsewhere.
+
+I hope you understand.
+
+Best regards,
+[Your Name]"
+649,reschedule,"something came up, lets move our call tomorrow to some other day","Hi,
+
+Something has come up, so I will not be able to join our call tomorrow. Could we move it to another day?
+
+I apologise for the inconvenience.
+
+Best regards,
+[Your Name]"
+650,complaint,"worst support ever. no one replies abt my office chair","Hello Support Team,
+
+I have not received any reply about my office chair. Could you please look into this and update me on its status?
 
 Thank you,
-Dev"
-88,issue_report,"getting error in the marketing campaign since morning. pls look","Hi Aisha,
+[Your Name]"
+651,meeting_request,"need 30 min with you abt the client dashboard. on Thursday 2 PM fine??","Hi,
 
-We are seeing an issue in the marketing campaign: users have been unable to log in since this morning. This is affecting customers, so could you please look into it as a priority?
+Could I have 30 minutes of your time on Thursday at 2 PM to discuss the client dashboard?
 
-I am happy to share logs or screenshots if needed.
+If that does not suit you, please suggest another slot.
 
 Thanks,
-Tahir"
-89,introduction,"adding Pooja here. he will help u with the onboarding flow","Hi Arjun,
+[Your Name]"
+652,payment_delay,"Meera $3,750 7 din baad bhej dunga, abhi thoda issue hai","Hi Meera,
 
-I would like to introduce you to Pooja, who is working on the onboarding flow. I think a quick conversation between you two would be useful, so I will let you take it from here.
+Due to a temporary issue, I will send the payment of $3,750 in 7 days. I apologise for the delay.
 
-Best regards"
-90,payment_reminder,"Rohan payment of $1,200 still pending. pls clear it","Hi Rohan,
-
-This is a friendly reminder that the payment of $1,200 is still pending. Could you please confirm when we can expect it to be processed?
-
-If it has already been paid, kindly share the transaction details so we can update our records.
+Thank you for your understanding.
 
 Best regards,
-Zoya"
+[Your Name]"
+653,thank_you,"Priya great job on the data migration thanks man","Hi Priya,
+
+Great job on the data migration, and thank you for all your work on it. I really appreciate it.
+
+Best regards,
+[Your Name]"
+654,issue_report,"Imran the onboarding flow down!!! check now","Hi Imran,
+
+The onboarding flow is down. Could you please check it right away?
+
+I can share logs or screenshots if needed.
+
+Thanks,
+[Your Name]"
+655,leave_request,"not coming on Thursday bcoz of a family function, sorry for late info","Hi,
+
+Due to a family function, I will not be able to come in on Thursday. I apologise for the late notice and will make sure my pending work is covered.
+
+Please let me know if this is okay.
+
+Best regards,
+[Your Name]"
+656,leave_request,"not coming next Monday bcoz of fever, sorry for late info","Hi,
+
+Due to fever, I will not be able to come in next Monday. I apologise for the late notice and will make sure my pending work is covered.
+
+Please let me know if this is okay.
+
+Best regards,
+[Your Name]"
+657,status_update,"update: the client dashboard testing going on, some bugs, done by on Tuesday","Hi,
+
+Here is an update on the client dashboard: testing is in progress and we are fixing a few bugs. We expect to finish on Tuesday.
+
+I will let you know if anything changes.
+
+Best regards,
+[Your Name]"
+658,apology,"my bad abt the sales figures issue Meera. wont happen again","Hi Meera,
+
+I apologise for the issue with the sales figures. I will make sure it does not happen again.
+
+Thank you for your patience.
+
+Best regards,
+[Your Name]"
+659,payment_reminder,"hi invoice of Rs 1,20,000 not paid yet. when u will pay","Hi,
+
+This is a reminder that the invoice for Rs 1,20,000 has not been paid yet. Could you please let me know when we can expect the payment?
+
+Best regards,
+[Your Name]"
+660,payment_delay,"Ananya Rs 25,000 10 din baad bhej dunga, abhi thoda issue hai","Hi Ananya,
+
+Due to a temporary issue, I will send the payment of Rs 25,000 in 10 days. I apologise for the delay.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]"
+661,follow_up,"reminder!!! still waiting for ur response on the client dashboard","Hi,
+
+This is a gentle reminder that I am still waiting for your response on the client dashboard. Could you share an update when you have a moment?
+
+Thank you,
+[Your Name]"
+662,payment_reminder,"hi invoice of $3,750 not paid yet. when u will pay","Hi,
+
+This is a reminder that the invoice for $3,750 has not been paid yet. Could you please let me know when we can expect the payment?
+
+Best regards,
+[Your Name]"
+663,payment_delay,"Vikram $1,200 10 din baad bhej dunga, abhi thoda issue hai","Hi Vikram,
+
+Due to a temporary issue, I will send the payment of $1,200 in 10 days. I apologise for the delay.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]"
+664,issue_report,"Rahul the client dashboard down!!! check now","Hi Rahul,
+
+The client dashboard is down. Could you please check it right away?
+
+I can share logs or screenshots if needed.
+
+Thanks,
+[Your Name]"
+665,payment_delay,"Arjun $3,750 7 din baad bhej dunga, abhi thoda issue hai","Hi Arjun,
+
+Due to a temporary issue, I will send the payment of $3,750 in 7 days. I apologise for the delay.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]"
+666,leave_request,"not coming on Monday bcoz of fever, sorry for late info","Hi,
+
+Due to fever, I will not be able to come in on Monday. I apologise for the late notice and will make sure my pending work is covered.
+
+Please let me know if this is okay.
+
+Best regards,
+[Your Name]"
+667,request_info,"where is the invoice?? need today","Hi,
+
+Could you please share the invoice? I need it today, so receiving it soon would be a great help.
+
+Thanks in advance,
+[Your Name]"
+668,issue_report,"Kavya the marketing campaign down!!! check now","Hi Kavya,
+
+The marketing campaign is down. Could you please check it right away?
+
+I can share logs or screenshots if needed.
+
+Thanks,
+[Your Name]"
+669,request_info,"where is the presentation?? need today","Hi,
+
+Could you please share the presentation? I need it today, so receiving it soon would be a great help.
+
+Thanks in advance,
+[Your Name]"
+670,decline,"sorry not possible for me on Wednesday. busy","Hi,
+
+Unfortunately, I will not be available on Wednesday, as I am already committed elsewhere.
+
+I hope you understand.
+
+Best regards,
+[Your Name]"
+671,request_info,"where is the contract?? need today","Hi,
+
+Could you please share the contract? I need it today, so receiving it soon would be a great help.
+
+Thanks in advance,
+[Your Name]"
+672,payment_reminder,"hi invoice of Rs 25,000 not paid yet. when u will pay","Hi,
+
+This is a reminder that the invoice for Rs 25,000 has not been paid yet. Could you please let me know when we can expect the payment?
+
+Best regards,
+[Your Name]"
+673,status_update,"update: the onboarding flow testing going on, some bugs, done by on Tuesday","Hi,
+
+Here is an update on the onboarding flow: testing is in progress and we are fixing a few bugs. We expect to finish on Tuesday.
+
+I will let you know if anything changes.
+
+Best regards,
+[Your Name]"
+674,issue_report,"Rahul the data migration down!!! check now","Hi Rahul,
+
+The data migration is down. Could you please check it right away?
+
+I can share logs or screenshots if needed.
+
+Thanks,
+[Your Name]"
+675,complaint,"worst support ever. no one replies abt my laptop","Hello Support Team,
+
+I have not received any reply about my laptop. Could you please look into this and update me on its status?
+
+Thank you,
+[Your Name]"
+676,decline,"sorry not possible for me on Thursday. busy","Hi,
+
+Unfortunately, I will not be available on Thursday, as I am already committed elsewhere.
+
+I hope you understand.
+
+Best regards,
+[Your Name]"
+677,deadline_extension,"sorry Priya we are late on the client dashboard, give us 10 days more pls","Hi Priya,
+
+I am sorry, but we are behind schedule on the client dashboard. Could you give us 10 more days to complete it?
+
+I will keep you updated on progress. Please let me know if this works for you.
+
+Best regards,
+[Your Name]"
+678,payment_delay,"Rahul Rs 1,20,000 2 din baad bhej dunga, abhi thoda issue hai","Hi Rahul,
+
+Due to a temporary issue, I will send the payment of Rs 1,20,000 in 2 days. I apologise for the delay.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]"
+679,meeting_request,"need 30 min with you abt the onboarding flow. on Thursday 2 PM fine??","Hi,
+
+Could I have 30 minutes of your time on Thursday at 2 PM to discuss the onboarding flow?
+
+If that does not suit you, please suggest another slot.
+
+Thanks,
+[Your Name]"
+680,meeting_request,"need 30 min with you abt the website redesign. on Monday 3 PM fine??","Hi,
+
+Could I have 30 minutes of your time on Monday at 3 PM to discuss the website redesign?
+
+If that does not suit you, please suggest another slot.
+
+Thanks,
+[Your Name]"
+681,apology,"my bad abt the sales figures issue Aisha. wont happen again","Hi Aisha,
+
+I apologise for the issue with the sales figures. I will make sure it does not happen again.
+
+Thank you for your patience.
+
+Best regards,
+[Your Name]"
+682,status_update,"update: the mobile app launch testing going on, some bugs, done by tomorrow","Hi,
+
+Here is an update on the mobile app launch: testing is in progress and we are fixing a few bugs. We expect to finish tomorrow.
+
+I will let you know if anything changes.
+
+Best regards,
+[Your Name]"
+683,follow_up,"reminder!!! still waiting for ur response on the onboarding flow","Hi,
+
+This is a gentle reminder that I am still waiting for your response on the onboarding flow. Could you share an update when you have a moment?
+
+Thank you,
+[Your Name]"
+684,status_update,"update: the marketing campaign testing going on, some bugs, done by on Tuesday","Hi,
+
+Here is an update on the marketing campaign: testing is in progress and we are fixing a few bugs. We expect to finish on Tuesday.
+
+I will let you know if anything changes.
+
+Best regards,
+[Your Name]"
+685,thank_you,"Vikram great job on the client dashboard thanks man","Hi Vikram,
+
+Great job on the client dashboard, and thank you for all your work on it. I really appreciate it.
+
+Best regards,
+[Your Name]"
+686,apology,"my bad abt the test report issue Aisha. wont happen again","Hi Aisha,
+
+I apologise for the issue with the test report. I will make sure it does not happen again.
+
+Thank you for your patience.
+
+Best regards,
+[Your Name]"
+687,issue_report,"John the payment integration down!!! check now","Hi John,
+
+The payment integration is down. Could you please check it right away?
+
+I can share logs or screenshots if needed.
+
+Thanks,
+[Your Name]"
+688,payment_delay,"Sneha Rs 48,500 2 din baad bhej dunga, abhi thoda issue hai","Hi Sneha,
+
+Due to a temporary issue, I will send the payment of Rs 48,500 in 2 days. I apologise for the delay.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]"
+689,leave_request,"not coming on Tuesday bcoz of a doctor's appointment, sorry for late info","Hi,
+
+Due to a doctor's appointment, I will not be able to come in on Tuesday. I apologise for the late notice and will make sure my pending work is covered.
+
+Please let me know if this is okay.
+
+Best regards,
+[Your Name]"
+690,apology,"my bad abt the contract issue Arjun. wont happen again","Hi Arjun,
+
+I apologise for the issue with the contract. I will make sure it does not happen again.
+
+Thank you for your patience.
+
+Best regards,
+[Your Name]"
+691,meeting_request,"need 30 min with you abt the marketing campaign. tomorrow 2 PM fine??","Hi,
+
+Could I have 30 minutes of your time tomorrow at 2 PM to discuss the marketing campaign?
+
+If that does not suit you, please suggest another slot.
+
+Thanks,
+[Your Name]"
+692,meeting_request,"need 30 min with you abt the mobile app launch. next Monday 4:30 PM fine??","Hi,
+
+Could I have 30 minutes of your time next Monday at 4:30 PM to discuss the mobile app launch?
+
+If that does not suit you, please suggest another slot.
+
+Thanks,
+[Your Name]"
+693,meeting_request,"need 30 min with you abt the marketing campaign. on Thursday 10 AM fine??","Hi,
+
+Could I have 30 minutes of your time on Thursday at 10 AM to discuss the marketing campaign?
+
+If that does not suit you, please suggest another slot.
+
+Thanks,
+[Your Name]"
+694,thank_you,"David great job on the client dashboard thanks man","Hi David,
+
+Great job on the client dashboard, and thank you for all your work on it. I really appreciate it.
+
+Best regards,
+[Your Name]"
+695,deadline_extension,"sorry Imran we are late on the mobile app launch, give us 3 days more pls","Hi Imran,
+
+I am sorry, but we are behind schedule on the mobile app launch. Could you give us 3 more days to complete it?
+
+I will keep you updated on progress. Please let me know if this works for you.
+
+Best regards,
+[Your Name]"
+696,decline,"sorry not possible for me on Monday. busy","Hi,
+
+Unfortunately, I will not be available on Monday, as I am already committed elsewhere.
+
+I hope you understand.
+
+Best regards,
+[Your Name]"
+697,deadline_extension,"sorry Ananya we are late on the mobile app launch, give us 3 days more pls","Hi Ananya,
+
+I am sorry, but we are behind schedule on the mobile app launch. Could you give us 3 more days to complete it?
+
+I will keep you updated on progress. Please let me know if this works for you.
+
+Best regards,
+[Your Name]"
+698,reschedule,"something came up, lets move our call on Friday to some other day","Hi,
+
+Something has come up, so I will not be able to join our call on Friday. Could we move it to another day?
+
+I apologise for the inconvenience.
+
+Best regards,
+[Your Name]"
