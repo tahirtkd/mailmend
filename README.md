@@ -31,7 +31,7 @@ Many people, especially first-time professionals and non-native English speakers
 ```python
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
 
-repo = "YOUR_HF_USERNAME/mailmend-flan-t5-base"
+repo = "tahirtkd/mailmend-flan-t5-base"
 tok = AutoTokenizer.from_pretrained(repo)
 model = AutoModelForSeq2SeqLM.from_pretrained(repo)
 

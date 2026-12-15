@@ -16,7 +16,7 @@ from transformers import (
     Seq2SeqTrainingArguments,
 )
 
-HF_REPO = "YOUR_HF_USERNAME/mailmend-flan-t5-base"  # change YOUR_HF_USERNAME
+HF_REPO = "tahirtkd/mailmend-flan-t5-base"
 BASE_MODEL = "google/flan-t5-base"
 PREFIX = "Rewrite this email to be clear and professional: "
 
